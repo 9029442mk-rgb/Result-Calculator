@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #e9e4ff,
+        #fceafa,
+        #dce9ff
+    );
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+
+    background: white;
+    padding: 30px;
+
+    border-radius: 24px;
+
+    box-shadow: 0 15px 40px
+    rgba(41, 36, 92, 0.15);
+
+    animation: appear 0.8s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.header i {
+    font-size: 42px;
+    color: #7667e8;
+    margin-bottom: 12px;
+}
+
+.header h1 {
+    color: #29245c;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #888;
+    font-size: 14px;
+}
+
+.progress-section {
+    margin-bottom: 25px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 9px;
+    color: #51477c;
+    font-size: 13px;
+}
+
+.progress-bar {
+    height: 10px;
+    background: #eeeaff;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(
+        90deg, #7667e8, #c084fc
+    );
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.subjects label {
+    display: block;
+    color: #51477c;
+    font-weight: bold;
+    margin: 15px 0 7px;
+}
+
+.subjects label i {
+    color: #927eea;
+    margin-right: 7px;
+}
+
+.subjects input {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #e3ddff;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.subjects input:focus {
+    border-color: #7667e8;
+    box-shadow: 0 0 10px #d8d0ff;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+button {
+    flex: 1;
+    padding: 13px 8px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#calculate {
+    color: white;
+    background: linear-gradient(
+        135deg, #7667e8, #a477db
+    );
+}
+
+#reset {
+    color: #51477c;
+    background: #eeeaff;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px #d8d0ff;
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+.result {
+    margin-top: 25px;
+    animation: appear 0.5s ease;
+}
+
+.result h2 {
+    color: #51477c;
+    margin-bottom: 15px;
+}
+
+.result-card {
+    background: #f6f3ff;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    transition: 0.3s;
+}
+
+.result-card:hover {
+    transform: translateX(5px);
+    background: #eeeaff;
+}
+
+.result-card p {
+    color: #888;
+    font-size: 13px;
+}
+
+.result-card h3 {
+    color: #5140b0;
+    font-size: 23px;
+    margin-top: 5px;
+}
+
+.status {
+    padding: 13px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+    background: #e7f8ed;
+    color: #23834b;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 400px) {
+    .container {
+        padding: 20px;
+    }
+
+    .header h1 {
+        font-size: 21px;
+    }
+
+    button {
+        font-size: 11px;
+    }
+}
